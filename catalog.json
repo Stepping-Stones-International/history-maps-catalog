@@ -8,7 +8,8 @@
       "repository": "Stepping-Stones-International/history-maps-topic-second-temple",
       "path": "topics/second-temple/manifest.json",
       "version": "0.1.0",
-      "license": "TBD"
+      "license": "CC-BY-4.0",
+      "status": "draft"
     }
   ]
 }
