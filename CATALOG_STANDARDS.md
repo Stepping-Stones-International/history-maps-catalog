@@ -55,6 +55,50 @@ be validated and previewed before it changes an existing imported topic.
 The catalog pins an exact repository commit. Existing users remain on their
 installed package version until they explicitly approve an update.
 
+## Contributor index repositories
+
+Each contributor or institution may maintain one index repository containing
+one or more exported topic packages:
+
+```text
+history-maps-index-contributor/
+├── index.json
+└── exports/
+    └── topic-name/
+        ├── manifest.json
+        ├── topic.json
+        ├── SOURCES.md
+        └── ATTRIBUTION.md
+```
+
+The root `index.json` identifies the contributor for the catalog:
+
+```json
+{
+  "schema_version": "1.0.0",
+  "index_type": "history-maps-contributor-index",
+  "id": "stepping-stones",
+  "name": "Stepping Stones International",
+  "kind": "organization",
+  "website": "https://steppingstonesinternational.org",
+  "github": "Stepping-Stones-International",
+  "description": "Historical teaching topics maintained by Stepping Stones International.",
+  "exports": [
+    {
+      "id": "second-temple",
+      "name": "Second Temple Jewish Context",
+      "path": "exports/second-temple/manifest.json"
+    }
+  ]
+}
+```
+
+Index metadata must not contain passwords, access tokens, private keys, or
+private contact information. Each export retains its own version, license,
+source, attribution, and compatibility metadata. The catalog review pins the
+index repository to an exact commit and approves individual export paths from
+that commit.
+
 Original topic data must use `CC-BY-4.0` unless the catalog maintainers have
 approved another compatible license. A `TBD` license is not publishable.
 
