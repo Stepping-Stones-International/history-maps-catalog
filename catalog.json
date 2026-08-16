@@ -1,5 +1,14 @@
 {
   "catalog_version": "1.0.0",
   "publisher": "Stepping Stones International",
-  "collections": []
+  "collections": [
+    {
+      "id": "second-temple",
+      "name": "Second Temple Jewish Context",
+      "repository": "Stepping-Stones-International/history-maps-topic-second-temple",
+      "path": "topics/second-temple/manifest.json",
+      "version": "0.1.0",
+      "license": "TBD"
+    }
+  ]
 }
